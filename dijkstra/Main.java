@@ -2,16 +2,14 @@ package dijkstra;
 import java.util.List;
 import java.util.ArrayList;
 
-/**
- * Lớp chính để chạy chương trình.
- */
 public class Main {
 
     public static void main(String[] args) {
-        int V = 5;
-        List<List<Edge>> graph = new ArrayList<>();
-        for (int i = 0; i < V; i++) {
-            graph.add(new ArrayList<>());
+        // Tạo đồ thị dưới dạng danh sách kề
+        int V = 5; // Số đỉnh
+        List<List<Edge>> graph = new ArrayList<>(); // Danh sách kề
+        for (int i = 0; i < V; i++) { 
+            graph.add(new ArrayList<>()); // Khởi tạo danh sách kề cho mỗi đỉnh
         }
 
         // Thêm cạnh (đồ thị có hướng)
@@ -22,7 +20,7 @@ public class Main {
         graph.get(2).add(new Edge(1, 2));
         graph.get(2).add(new Edge(3, 4));
 
-        // Gọi phương thức dijkstra từ lớp Dijkstra
-        Dijkstra.dijkstra(graph, 0);
+        // Gọi phương thức dijkstra tĩnh từ lớp Dijkstra
+        Dijkstra.dijkstra(graph, 0); 
     }
 }

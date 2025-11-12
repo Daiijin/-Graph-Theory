@@ -1,10 +1,8 @@
-package dijkstra;
-/**
- * Lớp biểu diễn một cạnh trong đồ thị.
- */
+package dijkstra;   
+
 public class Edge {
-    // Chúng ta để public để dễ dàng truy cập từ lớp Dijkstra
-    public int to, weight; 
+    // Lớp biểu diễn một cạnh trong đồ thị
+    public int to, weight;
 
     public Edge(int to, int weight) {
         this.to = to;
